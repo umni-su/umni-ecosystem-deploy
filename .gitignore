@@ -1,0 +1,18 @@
+# Локальная конфигурация и секреты
+.env
+env_config/.env
+*.key
+*.bak
+*.bak.*
+
+.idea
+
+# Данные запущенного стека
+logs/
+storage/
+plugins/custom/
+backups/
+
+# Прочее
+*.log
+.DS_Store
